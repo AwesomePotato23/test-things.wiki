@@ -1,0 +1,1 @@
+This is literally just a code project to learn and practice other coding languages. Making a wiki would be stupid lol, wait... but I just made this one-
